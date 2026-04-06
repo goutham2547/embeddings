@@ -1,0 +1,9 @@
+Retrieval-Augmented Generation (RAG) is a technique that enhances large language model (LLM) accuracy and relevance by fetching external, up-to-date data before generating a response. 
+It reduces hallucinations and provides domain-specific expertise by connecting LLMs to authoritative, user-defined knowledge bases without requiring model retraining. 
+
+Python is a high-level, general-purpose programming language renowned for its readability and versatility. 
+It was created by Guido van Rossum in the late 1980s and named after the comedy series Monty Python’s Flying Circus.
+
+Machine learning (ML) is a subset of artificial intelligence that allows computers to learn from data and improve their performance without being explicitly programmed. 
+It is essentially the science of using algorithms to discover patterns and make predictions. 
+
